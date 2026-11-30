@@ -148,5 +148,15 @@
     "link": "https://blog.chromium.org/2025/10/automatic-notification-permission.html",
     "category": "tools",
     "category_id": 4
+  },
+  {
+    "date": "2026-11-30T15:39:55.791501+00:00",
+    "week": 49,
+    "source": "StackOverflow Blog",
+    "title": "Trucos de código de Doom/Quake",
+    "content_text": "Descubre los ingeniosos hacks que hicieron veloces a los clásicos Doom y Quake.",
+    "link": "https://stackoverflow.blog/2026/11/17/coding-tricks-that-built-doom-and-quake/",
+    "category": "code",
+    "category_id": 11
   }
 ]
