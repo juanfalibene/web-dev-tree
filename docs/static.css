@@ -1,0 +1,12 @@
+.archive-notice {
+  margin: 0.75rem auto 0;
+  max-width: 680px;
+  padding: 0.55rem 0.9rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: #444;
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 6px;
+}
+

@@ -1,0 +1,817 @@
+{
+  "meta": {
+    "title": "Web Dev Tree",
+    "description": "Curated web development & UX/UI resources",
+    "exported_at": "2026-12-07",
+    "total": 75
+  },
+  "categories": [
+    {
+      "slug": "ai",
+      "name": "AI",
+      "id": 14
+    },
+    {
+      "slug": "articles",
+      "name": "Articles",
+      "id": 9
+    },
+    {
+      "slug": "blogs",
+      "name": "Blogs",
+      "id": 12
+    },
+    {
+      "slug": "code",
+      "name": "Code",
+      "id": 11
+    },
+    {
+      "slug": "courses",
+      "name": "Courses",
+      "id": 5
+    },
+    {
+      "slug": "design",
+      "name": "Design",
+      "id": 10
+    },
+    {
+      "slug": "docs",
+      "name": "Docs",
+      "id": 7
+    },
+    {
+      "slug": "inspiration",
+      "name": "Inspiration",
+      "id": 3
+    },
+    {
+      "slug": "tools",
+      "name": "Tools",
+      "id": 4
+    },
+    {
+      "slug": "tutorials",
+      "name": "Tutorials",
+      "id": 6
+    },
+    {
+      "slug": "voices",
+      "name": "Voices",
+      "id": 13
+    }
+  ],
+  "resources": [
+    {
+      "title": "Trucos de código de Doom/Quake",
+      "description": "Descubre los ingeniosos hacks que hicieron veloces a los clásicos Doom y Quake.",
+      "link": "https://stackoverflow.blog/2026/11/17/coding-tricks-that-built-doom-and-quake/",
+      "categories": [
+        "code"
+      ],
+      "date": "2026-11-30 15:39:55",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Notificaciones menos molestas",
+      "description": "Reduce el ruido de notificaciones con esta nueva función inteligente de Chrome.",
+      "link": "https://blog.chromium.org/2025/10/automatic-notification-permission.html",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-11-23 14:50:49",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Usa Copilot más allá del código",
+      "description": "Aprende a planear, revisar y depurar tus proyectos usando IA.",
+      "link": "https://github.blog/ai-and-ml/github-copilot/beyond-code-generation-a-developers-guide-to-agentic-engineering/",
+      "categories": [
+        "ai"
+      ],
+      "date": "2026-11-16 12:53:08",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Crea generador de PDFs",
+      "description": "Convierte tus diseños web en PDFs fácilmente con JavaScript. ¡Ideal para principiantes!",
+      "link": "https://www.freecodecamp.org/news/build-pdf-storyboard-generator-javascript/",
+      "categories": [
+        "tutorials"
+      ],
+      "date": "2026-11-09 12:59:02",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "¿Sin Stripe? 3 formas de cobrar",
+      "description": "Descubre cómo recibir pagos online en tu web desde cualquier país.",
+      "link": "https://dev.to/hafedh_bendhia_d4882844b/stripe-doesnt-work-in-your-country-the-3-setups-that-actually-do-1b99",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-11-02 12:39:10",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Nuevas funciones en navegadores",
+      "description": "Descubre lo último y más útil que llegó a tu navegador.",
+      "link": "https://web.dev/blog/web-platform-09-2026?hl=en",
+      "categories": [
+        "blogs"
+      ],
+      "date": "2026-10-26 10:15:20",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Accesibilidad web con IA",
+      "description": "Descubre cómo usar IA para crear webs más accesibles.",
+      "link": "https://alistapart.com/article/opportunities-for-ai-in-accessibility/",
+      "categories": [
+        "ai"
+      ],
+      "date": "2026-10-19 10:00:49",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Extrae datos web con una sola API",
+      "description": "Convierte cualquier web en datos limpios de forma automática.",
+      "link": "https://www.producthunt.com/products/context-dev",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-10-12 12:11:57",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Crea máscaras 3D con IA",
+      "description": "¡Descubre cómo hacer una máscara 3D en tiempo real usando IA y Three.js!",
+      "link": "https://tympanus.net/codrops/2026/09/06/building-a-real-time-3d-face-mask-with-mediapipe-threlte-and-three-js/",
+      "categories": [
+        "ai"
+      ],
+      "date": "2026-10-08 09:03:57",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "CSS: ¡Adiós a las Media Queries!",
+      "description": "Descubre cómo las Container Queries hacen que tus componentes sean realmente adaptables.",
+      "link": "https://smashingmagazine.com/2026/09/stop-treating-css-container-queries-traditional-media-queries/",
+      "categories": [
+        "code"
+      ],
+      "date": "2026-09-28 11:00:00",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "IA: Palabras mágicas",
+      "description": "Descubre cómo obtener mejores respuestas de la IA con 'palabras mágicas'.",
+      "link": "https://stackoverflow.blog/2026/09/17/the-ai-magic-words/",
+      "categories": [
+        "ai"
+      ],
+      "date": "2026-09-21 10:01:03",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Adiós notificaciones molestas",
+      "description": "Descubre cómo Chrome te protege de notificaciones indeseadas. ¡Navega sin interrupciones!",
+      "link": "https://blog.chromium.org/2025/10/automatic-notification-permission.html",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-09-14 09:57:35",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Arquitectura de la información: qué es y cómo hacerlo",
+      "description": "x UI From Mars",
+      "link": "https://uifrommars.com/arquitectura-de-la-informacion/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-09-12 09:08:16",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Evaluate LLMs Before Production",
+      "description": "Lessons learned evaluating LLMs for real-world secret scanning.",
+      "link": "https://github.blog/ai-and-ml/llms/how-to-evaluate-llms-before-production/",
+      "categories": [
+        "ai"
+      ],
+      "date": "2026-09-07 07:37:32",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "CDN Cache Made Site Slower",
+      "description": "Descubre por qué una caché CDN hizo que tu sitio fuera más lento y cómo evitarlo.",
+      "link": "https://www.freecodecamp.org/news/cdn-cache-made-my-site-slower/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-08-31 10:31:10",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "The AI Aesthetic",
+      "description": "Some patterns that’ve been refined by AI interfaces",
+      "link": "https://blog.jim-nielsen.com/2026/ai-aesthetic/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-08-24 08:36:03",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Stop XSS Attacks",
+      "description": "Introducción a Content Security Policy (CSP) para mitigar ataques XSS.",
+      "link": "https://dev.to/saurav_tb_pandey/stop-xss-attacks-cold-an-introduction-to-content-security-policy-csp-383m",
+      "categories": [
+        "tutorials"
+      ],
+      "date": "2026-08-24 04:41:41",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "WEB.DEV",
+      "description": "Guidance to build modern web experiences that work on any browser.",
+      "link": "https://web.dev/",
+      "categories": [
+        "blogs"
+      ],
+      "date": "2026-08-18 16:44:32",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Novedades Plataforma Web Mayo 2026",
+      "description": "Explora nuevas funciones en navegadores web estables y beta de Mayo 2026.",
+      "link": "https://web.dev/blog/web-platform-05-2026?hl=en",
+      "categories": [
+        "blogs"
+      ],
+      "date": "2026-08-17 04:39:01",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Main Thread Blocking",
+      "description": "Análisis profundo sobre cuándo es aceptable bloquear el hilo principal en JS.",
+      "link": "https://smashingmagazine.com/2026/07/when-makes-sense-block-main-thread/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-07-20 06:38:40",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "AI Coding Chaos to Playbook",
+      "description": "Transform AI development from chaos to a repeatable system.",
+      "link": "https://stackoverflow.blog/2026/07/02/ai-coding-chaos-into-a-repeatable-playbook/",
+      "categories": [
+        "voices"
+      ],
+      "date": "2026-07-13 06:45:22",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "GitHub Copilot: Más allá de los tokens",
+      "description": "Mejora el manejo de contexto y enrutamiento de modelos para optimizar el trabajo útil.",
+      "link": "https://github.blog/ai-and-ml/github-copilot/getting-more-from-each-token-how-copilot-improves-context-handling-and-model-routing/",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-06-29 08:50:57",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Evitar uso excesivo de useCallback/useMemo",
+      "description": "Guía para optimizar el uso de useCallback y useMemo en React, evitando patrones innecesarios.",
+      "link": "https://www.freecodecamp.org/news/how-to-avoid-overusing-usecallback-and-usememo-in-react/",
+      "categories": [
+        "tutorials"
+      ],
+      "date": "2026-06-22 09:39:52",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Taste Lab",
+      "description": "Your AI agent gets the taste (skill)",
+      "link": "https://www.tastelab.xyz/",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-06-17 09:03:53",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "What is AX?",
+      "description": "Design in the age of agents",
+      "link": "https://maeda.pm/2026/06/11/what-is-ax/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-06-17 08:59:44",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Android App Dev in Emerging Mkts",
+      "description": "Descubre por qué Android domina en mercados emergentes y su futuro.",
+      "link": "https://dev.to/upwork_floatinginfotech_/why-android-app-development-still-rules-in-emerging-markets-in-2026-1nf7",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-06-15 09:52:58",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Navigation API - Baseline",
+      "description": "Mejora la navegación en SPAs con la nueva API Navigation.",
+      "link": "https://web.dev/blog/baseline-navigation-api?hl=en",
+      "categories": [
+        "docs"
+      ],
+      "date": "2026-06-08 08:46:28",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "AI en Accesibilidad",
+      "description": "Explora cómo la IA puede mejorar la accesibilidad web y aborda el escepticismo.",
+      "link": "https://alistapart.com/article/opportunities-for-ai-in-accessibility/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-06-01 09:14:07",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "The Incident Challenge",
+      "description": "Juegos de depuración de producción para ingenieros de software",
+      "link": "https://www.producthunt.com/products/the-incident-challenge",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-05-25 08:12:34",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "HOW To Describe Images",
+      "description": "best practices that apply when writing a description for any image",
+      "link": "https://poet.bornaccessible.org/how.html",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-05-20 17:38:49",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "HTML-in-Canvas Proposal",
+      "description": "Explora la propuesta HTML-in-Canvas y sus aplicaciones prácticas.",
+      "link": "https://tympanus.net/codrops/2026/05/13/exploring-the-html-in-canvas-proposal/",
+      "categories": [
+        "tutorials"
+      ],
+      "date": "2026-05-20 16:58:46",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Architecture of Local-First Web",
+      "description": "Perspectiva honesta sobre apps web local-first en 2026 para devs escépticos.",
+      "link": "https://smashingmagazine.com/2026/05/architecture-local-first-web-development/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-05-12 06:31:55",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Problemas de LLM son de datos",
+      "description": "Explora por qué los LLM fallan con datos de producción reales y estructurados.",
+      "link": "https://stackoverflow.blog/2026/04/28/your-llm-issues-are-really-data-issues/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-05-05 06:09:50",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Okay Tools",
+      "description": "OKLCH tools that show you the difference",
+      "link": "https://pawelklasa.github.io/okay-tools",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-05-04 10:18:31",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Color is finally OK",
+      "description": "OKLCH in CSS",
+      "link": "https://medium.com/design-bootcamp/color-is-finally-ok-82f368f3408c",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-05-04 09:47:16",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Dialed",
+      "description": "Color Memory Game — How Well Can You Remember Colors?",
+      "link": "https://dialed.gg/",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-04-28 08:32:41",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Skia Graphite: Backend de Rasterización",
+      "description": "Futuro de la rasterización en Chrome con Skia Graphite.",
+      "link": "https://blog.chromium.org/2025/07/introducing-skia-graphite-chromes.html",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-04-28 06:24:46",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Nielsen Norman Group",
+      "description": "Globally trusted team of UX experts",
+      "link": "https://www.nngroup.com/",
+      "categories": [
+        "blogs"
+      ],
+      "date": "2026-04-23 07:53:56",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "AI Agents as User",
+      "description": "NM Group Blog article: The Expanding Definition of \"User\"",
+      "link": "https://www.nngroup.com/articles/ai-agents-as-users/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2026-04-23 07:49:29",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Highlights from Git 2.54",
+      "description": "Descubre las nuevas características y cambios en la última versión de Git.",
+      "link": "https://github.blog/open-source/git/highlights-from-git-2-54/",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-04-21 05:57:55",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "CSS `corner-shape` Property",
+      "description": "Libera esquinas creativas con `corner-shape` en CSS, más allá de `border-radius`.",
+      "link": "https://smashingmagazine.com/2026/03/beyond-border-radius-css-corner-shape-property-ui/",
+      "categories": [
+        "tutorials"
+      ],
+      "date": "2026-04-14 05:55:31",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Brad LearnWebDev",
+      "description": "CSS, JavaScript, and WordPress Dev",
+      "link": "https://www.youtube.com/@LearnWebCode",
+      "categories": [
+        "voices"
+      ],
+      "date": "2026-04-13 18:51:10",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Cómo aprender WP desde 0 en 2026",
+      "description": "Full video tutorial with Brad from LearnWebCode",
+      "link": "https://www.youtube.com/watch?v=hnIq2mXWvqA",
+      "categories": [
+        "tutorials"
+      ],
+      "date": "2026-04-13 18:47:14",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Minimal Gallery",
+      "description": "Beautiful & functional websites",
+      "link": "https://minimal.gallery/",
+      "categories": [
+        "inspiration"
+      ],
+      "date": "2026-04-10 13:28:46",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "User Experience (UX) Design Glossary",
+      "description": "Contributed by Olivia M",
+      "link": "https://www.qualtrics.com/articles/customer-experience/ux-design-glossary/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2025-10-14 08:25:09",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Codeium",
+      "description": "AI-powered code completion too",
+      "link": "https://codeium.com/",
+      "categories": [
+        "code"
+      ],
+      "date": "2024-10-20 17:43:47",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Happy Hues",
+      "description": "Colores seleccionados en contexto",
+      "link": "https://www.happyhues.co/palettes/10",
+      "categories": [
+        "tools"
+      ],
+      "date": "2024-10-20 12:21:40",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "ColorMagic",
+      "description": "AI Color Palette Generator",
+      "link": "https://colormagic.app/",
+      "categories": [
+        "tools"
+      ],
+      "date": "2024-10-20 12:18:41",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Paletas de colores UI",
+      "description": "Crea una paleta en solo 2 pasos",
+      "link": "https://www.uifrommars.com/crear-paletas-de-color-diseno-ui/",
+      "categories": [
+        "tools"
+      ],
+      "date": "2024-10-20 12:17:59",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "UI/UX Learning Guide - GitHub",
+      "description": "Repositorio con recursos sobre UX/UI, desde básicos hasta avanzados.",
+      "link": "https://github.com/hendurhance/ui-ux",
+      "categories": [
+        "articles"
+      ],
+      "date": "2024-10-20 12:15:36",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Top UX Articles 2022",
+      "description": "Selección de los mejores artículos sobre UX del año 2022.",
+      "link": "https://www.nngroup.com/news/item/top-10-ux-articles-of-2022/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2024-10-20 12:14:37",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "User Persona Generator (AI)",
+      "description": "Generador de user personas basado en inteligencia artificial.",
+      "link": "https://userpersona.dev/",
+      "categories": [
+        "tools"
+      ],
+      "date": "2024-10-20 12:13:54",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Visual Design Rules",
+      "description": "Reglas básicas de diseño visual que puedes seguir para lograr consistencia y legibilidad.",
+      "link": "https://anthonyhobday.com/sideprojects/saferules/?utm_source=Codrops+Subscribers&utm_campaign=b2765685a1-EMAIL_CAMPAIGN_2023_01_20_03_25_COPY_01&utm_medium=email&utm_term=0_-a43123b2e4-%5BLIST_EMAIL_ID%5D",
+      "categories": [
+        "design"
+      ],
+      "date": "2024-10-20 12:12:45",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Crazy 8's - uiFromMars",
+      "description": "Técnica para generar ideas en 8 minutos, popular en procesos de diseño ágil.",
+      "link": "https://www.uifrommars.com/guia-completa-crazy-8s/",
+      "categories": [
+        "design"
+      ],
+      "date": "2024-10-20 12:11:56",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "CSS &amp; HTML Buttons",
+      "description": "Botones personalizables hechos con puro CSS y HTML, fáciles de implementar.",
+      "link": "https://uiverse.io/elements",
+      "categories": [
+        "code"
+      ],
+      "date": "2024-10-20 12:10:53",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "DEV.to",
+      "description": "Una colección de trucos útiles de JavaScript para mejorar tu código.",
+      "link": "https://dev.to/",
+      "categories": [
+        "blogs"
+      ],
+      "date": "2024-10-20 12:06:44",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Eloquent JavaScript (en Español)",
+      "description": "Libro gratuito sobre JavaScript, ideal para principiantes y avanzados.",
+      "link": "https://eloquentjavascript.net/",
+      "categories": [
+        "courses"
+      ],
+      "date": "2024-10-20 12:04:59",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "ESLint - JavaScript Linter",
+      "description": "Detecta y soluciona errores en tu código JavaScript con ESLint.",
+      "link": "https://eslint.org/",
+      "categories": [
+        "tools"
+      ],
+      "date": "2024-10-20 12:03:46",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Modern React - react.gg",
+      "description": "Plataforma interactiva para aprender React a través de proyectos prácticos.",
+      "link": "https://react.gg/",
+      "categories": [
+        "code"
+      ],
+      "date": "2024-10-20 12:02:20",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Sarah L. Fossheim",
+      "description": "Especialista en accesibilidad, comparte tutoriales y recursos sobre diseño accesible.",
+      "link": "https://fossheim.io/",
+      "categories": [
+        "tutorials"
+      ],
+      "date": "2024-10-20 11:59:44",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Wes Bos Courses Dashboard",
+      "description": "Una colección de cursos prácticos para desarrolladores de front-end.",
+      "link": "https://wesbos.com/courses",
+      "categories": [
+        "courses"
+      ],
+      "date": "2024-10-20 11:58:15",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "CSS Grid: Interactive Guide",
+      "description": "",
+      "link": "https://www.joshwcomeau.com/css/interactive-guide-to-grid/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2024-10-04 09:52:50",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "w3 Schools",
+      "description": "",
+      "link": "https://www.w3schools.com/",
+      "categories": [
+        "docs"
+      ],
+      "date": "2024-10-04 09:42:37",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Joshw Comeau",
+      "description": "",
+      "link": "https://www.joshwcomeau.com/",
+      "categories": [
+        "blogs"
+      ],
+      "date": "2024-10-04 09:39:51",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "CSS Selectors: A Visual Guide",
+      "description": "",
+      "link": "https://www.fffuel.co/css-selectors",
+      "categories": [
+        "code"
+      ],
+      "date": "2024-10-04 09:30:00",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Traversy Media",
+      "description": "",
+      "link": "https://www.youtube.com/traversymedia",
+      "categories": [
+        "voices"
+      ],
+      "date": "2024-10-04 09:23:22",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "MDN Web Docs",
+      "description": "",
+      "link": "https://developer.mozilla.org/en-US/",
+      "categories": [
+        "docs"
+      ],
+      "date": "2024-10-04 09:21:08",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Dead Simple Sites",
+      "description": "",
+      "link": "https://deadsimplesites.com/",
+      "categories": [
+        "inspiration"
+      ],
+      "date": "2024-10-04 09:19:45",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "One Page Love",
+      "description": "",
+      "link": "https://onepagelove.com/",
+      "categories": [
+        "inspiration"
+      ],
+      "date": "2024-10-04 09:16:59",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "SiteInspire",
+      "description": "",
+      "link": "https://www.siteinspire.com/",
+      "categories": [
+        "inspiration"
+      ],
+      "date": "2024-10-04 09:15:06",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Midudev",
+      "description": "",
+      "link": "https://www.youtube.com/midudev",
+      "categories": [
+        "voices"
+      ],
+      "date": "2024-10-04 09:07:48",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Kevin Powell",
+      "description": "",
+      "link": "https://www.youtube.com/kevinpowell",
+      "categories": [
+        "voices"
+      ],
+      "date": "2024-10-04 08:52:03",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "CSS Masonry &amp; CSS Grid",
+      "description": "",
+      "link": "https://css-tricks.com/css-masonry-css-grid/",
+      "categories": [
+        "articles"
+      ],
+      "date": "2024-10-04 08:48:46",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "Dialy.dev",
+      "description": "",
+      "link": "https://app.daily.dev/",
+      "categories": [
+        "blogs"
+      ],
+      "date": "2024-10-04 08:47:19",
+      "source": "wordpress-export"
+    },
+    {
+      "title": "UI from Mars",
+      "description": "",
+      "link": "https://www.uifrommars.com/",
+      "categories": [
+        "blogs"
+      ],
+      "date": "2024-10-04 08:40:04",
+      "source": "wordpress-export"
+    }
+  ]
+}

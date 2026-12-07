@@ -304,6 +304,7 @@ section.tree-list ul.tree {
   flex-direction: column;
   align-items: center;
   gap: 1em;
+  width: 100%;
 }
 
 section.tree-list ul.categories,
@@ -373,8 +374,9 @@ section.tree-list ul.tree li.node {
   display: none;
   align-items: center;
   justify-content: space-between;
-  min-width: 50vw;
-  width: 90vw;
+  /* Ancho relativo a la caja contenedora (antes 90vw, se salía en pantallas grandes) */
+  width: 100%;
+  max-width: 100%;
   margin: 0 auto;
   text-align: center;
   font-size: 1rem;

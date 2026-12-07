@@ -1,37 +1,37 @@
 # web-dev-tree
 
-**Web Dev Tree** is a simple WordPress theme designed to help developers and designers easily share and manage resources. This theme allows users to create a personalized list of links to articles, tutorials, tools, and inspiration in a clean and organized manner.
+**Web Dev Tree** is a clean, lightweight Linktree-style directory designed for web developers and UX/UI designers to share and filter curated resources by category.
 
-## Features
+> **Project Status (Archived Static Edition — Dec 2026):**  
+> The live site has been migrated from WordPress to a static HTML + JSON architecture hosted on GitHub Pages (`docs/`), while still receiving **1 AI-curated resource every week** via GitHub Actions (`scripts/curator_bot.py`).  
+> The original WordPress theme remains available here and in `dist/webdevtree-wp-theme.zip` for anyone who wants to install or adapt it.
 
-- **Custom Post Type**: Easily add resources to your list.
-- **Dynamic Categories**: Organize your resources with customizable categories.
-- **Responsive Design**: The theme is fully responsive and looks great on all devices.
-- **Customization Options**: Modify colors and styles through the WordPress Customizer.
-- **Easy Setup**: Simple installation process for quick setup.
+## Features (WordPress Theme)
 
-## Getting Started
+- **Custom Post Type (`resource`)**: Manage external links with title, excerpt, and `_external_link` meta field.
+- **Custom Taxonomy (`category_resource`)**: Dynamic color-coded category filtering in pure vanilla JS.
+- **Responsive Design**: Clean, minimal layout with mobile navigation.
+- **Customizer Options**: Footer link, label, and profile image customization.
+- **Resource Submission Template**: Optional front-end submission form (`template-submit-resource.php`).
 
-To get started with the **Web Dev Tree** theme, follow these steps:
+## Installing the WordPress Theme
 
-1. Download or clone this repository.
-2. Upload the theme to your WordPress installation (in the `wp-content/themes` directory).
-3. Activate the theme from the WordPress admin dashboard.
-4. Use the Custom Post Type to add your resources.
-5. Customize the appearance via the WordPress Customizer.
+1. Download `dist/webdevtree-wp-theme.zip` (or clone this repository).
+2. In your WordPress admin, go to **Appearance → Themes → Add New → Upload Theme** and upload the ZIP (or copy the theme folder into `wp-content/themes/`).
+3. Activate **Web Dev Tree** and create **Resources** with **Categories**.
 
-## Tutorial
+## Static Edition & Weekly AI Bot (`docs/` + `scripts/`)
 
-For a step-by-step guide on how to create and customize your own WordPress theme, check out my tutorial: [How to Create a WordPress Theme](https://juanfalibene.com/writing/#/post/id=655&category=idea-de-proyecto).
+- `docs/data/resources.json`: Master JSON dataset of curated resources.
+- `scripts/build_static.py`: Rebuilds `docs/index.html` from `docs/data/resources.json`.
+- `scripts/curator_bot.py`: Weekly RSS + Gemini curator. Supports `PUBLISH_MODE=static` (default, updates `docs/data/resources.json` and rebuilds `docs/index.html`) as well as `wp` or `both`.
+- `.github/workflows/ai_curation.yml`: Runs every Monday to curate 1 resource and commit the updated static site.
+- `.github/workflows/deploy_pages.yml`: Deploys `docs/` to GitHub Pages.
 
-## Contributing
+## Suggesting a Resource
 
-Contributions are welcome! If you have suggestions or improvements, feel free to open an issue or submit a pull request.
+Instead of a database-backed form, suggestions are handled via [GitHub Issues](https://github.com/juanfalibene/web-dev-tree/issues/new) or Pull Requests.
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
----
-
-Happy coding!
+This project is licensed under the MIT / GPLv2+ compatible terms — see [LICENSE](LICENSE) and [style.css](style.css) for details.

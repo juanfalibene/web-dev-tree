@@ -83,18 +83,67 @@ def fetch_wp_categories(wp_api_url, wp_auth):
         print(f"Aviso: No se pudo obtener categorías dinámicas de WP ({e}). Usando mapa estático.")
     return {}
 
+def load_static_resources(resources_path):
+    """Carga docs/data/resources.json si existe; devuelve (data_dict, existing_links_set)."""
+    if not os.path.exists(resources_path):
+        return {"meta": {"title": "Web Dev Tree", "description": "Curated web development & UX/UI resources"}, "categories": [], "resources": []}, set()
+    with open(resources_path, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    links = {r.get("link", "").strip() for r in data.get("resources", []) if r.get("link")}
+    return data, links
+
+
+def append_static_resource(resources_path, new_resource, cat_slug, cat_id):
+    """Añade el recurso a docs/data/resources.json evitando duplicados y reconstruye docs/index.html."""
+    data, existing_links = load_static_resources(resources_path)
+    if new_resource["link"] in existing_links:
+        print(f"Aviso: El enlace ya existe en {resources_path}, omitiendo duplicado.")
+        return False
+
+    categories = data.get("categories", [])
+    if not any(c.get("slug") == cat_slug for c in categories):
+        categories.append({
+            "slug": cat_slug,
+            "name": cat_slug.capitalize(),
+            "id": cat_id,
+        })
+        categories.sort(key=lambda c: c["name"].lower())
+        data["categories"] = categories
+
+    resources = data.get("resources", [])
+    resources.insert(0, new_resource)
+    data["resources"] = resources
+    data.setdefault("meta", {})
+    data["meta"]["total"] = len(resources)
+    data["meta"]["last_updated"] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d")
+
+    with open(resources_path, "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+
+    print(f"Recurso guardado en {resources_path} (total: {len(resources)})")
+
+    # Reconstruir docs/index.html
+    import build_static
+    build_static.main()
+    return True
+
+
 def main():
     gemini_key = os.environ.get("GEMINI_API_KEY")
+    publish_mode = os.environ.get("PUBLISH_MODE", "static").lower().strip()
     wp_api_url = os.environ.get("WP_API_URL")
     wp_user = os.environ.get("WP_USERNAME")
     wp_pass = os.environ.get("WP_APP_PASS")
 
-    if not all([gemini_key, wp_api_url, wp_user, wp_pass]):
-        print("Missing required environment variables.")
+    if not gemini_key:
+        print("Missing required GEMINI_API_KEY environment variable.")
         sys.exit(1)
 
-    wp_auth = (wp_user, wp_pass)
-    dynamic_cats = fetch_wp_categories(wp_api_url, wp_auth)
+    use_wp = publish_mode in ("wp", "both") and all([wp_api_url, wp_user, wp_pass])
+    use_static = publish_mode in ("static", "both")
+
+    wp_auth = (wp_user, wp_pass) if use_wp else None
+    dynamic_cats = fetch_wp_categories(wp_api_url, wp_auth) if use_wp else {}
 
     # Categorías disponibles por defecto en WordPress
     categories_map = {
@@ -240,24 +289,49 @@ def main():
     cat_id = categories_map.get(selected_cat, categories_map.get("articles", 9))
     print(f"Recurso seleccionado: {data.get('title')} | Categoría: {selected_cat} (ID {cat_id})")
 
-    # Publicar en WordPress
-    wp_data = {
-        "title": data["title"],
-        "excerpt": data["content_text"],
-        "status": "publish",
-        "category_resource": [cat_id],
-        "meta": {
-            "_external_link": data["link"]
+    published_ok = False
+
+    # 1. Publicar en el sitio estático (docs/data/resources.json + docs/index.html)
+    if use_static:
+        base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+        resources_path = os.path.join(base_dir, "docs", "data", "resources.json")
+        new_resource = {
+            "title": data["title"],
+            "description": data["content_text"],
+            "link": data["link"],
+            "categories": [selected_cat if selected_cat in categories_map else "articles"],
+            "date": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M:%S"),
+            "source": target_feed["name"],
         }
-    }
+        append_static_resource(resources_path, new_resource, selected_cat, cat_id)
+        published_ok = True
 
-    print("Enviando POST a WordPress REST API...")
-    res = requests.post(f"{wp_api_url.rstrip('/')}", json=wp_data, auth=wp_auth)
+    # 2. Publicar en WordPress (solo si PUBLISH_MODE=wp o both y hay credenciales)
+    if use_wp:
+        wp_data = {
+            "title": data["title"],
+            "excerpt": data["content_text"],
+            "status": "publish",
+            "category_resource": [cat_id],
+            "meta": {
+                "_external_link": data["link"]
+            }
+        }
 
-    if res.status_code in [200, 201]:
-        print("Post publicado exitosamente!")
-        print(f"Link: {data['link']}")
+        print("Enviando POST a WordPress REST API...")
+        res = requests.post(f"{wp_api_url.rstrip('/')}", json=wp_data, auth=wp_auth)
 
+        if res.status_code in [200, 201]:
+            print("Post publicado exitosamente en WordPress!")
+            print(f"Link: {data['link']}")
+            published_ok = True
+        else:
+            print(f"Falló la publicación en WP: HTTP {res.status_code}")
+            print(res.text)
+            if not use_static:
+                sys.exit(1)
+
+    if published_ok:
         # Guardar en histórico local para registro y mantener actividad en el repo
         try:
             history_path = os.path.join(os.path.dirname(__file__), "curated_history.json")
@@ -289,10 +363,6 @@ def main():
             print("Registro guardado exitosamente en scripts/curated_history.json")
         except Exception as e:
             print(f"Aviso: No se pudo guardar en curated_history.json: {e}")
-    else:
-        print(f"Falló la publicación en WP: HTTP {res.status_code}")
-        print(res.text)
-        sys.exit(1)
 
 if __name__ == "__main__":
     main()
