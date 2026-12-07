@@ -158,5 +158,15 @@
     "link": "https://stackoverflow.blog/2026/11/17/coding-tricks-that-built-doom-and-quake/",
     "category": "code",
     "category_id": 11
+  },
+  {
+    "date": "2026-12-07T15:37:37.862650+00:00",
+    "week": 50,
+    "source": "Smashing Magazine",
+    "title": "Íconos de Accordion: ¿Cuáles usar?",
+    "content_text": "Descubre qué íconos funcionan mejor en accordions y cómo evitar errores comunes.",
+    "link": "https://smashingmagazine.com/2026/10/accordion-icons-which-work-best/",
+    "category": "design",
+    "category_id": 10
   }
 ]

@@ -3,7 +3,8 @@
     "title": "Web Dev Tree",
     "description": "Curated web development & UX/UI resources",
     "exported_at": "2026-12-07",
-    "total": 75
+    "total": 76,
+    "last_updated": "2026-12-07"
   },
   "categories": [
     {
@@ -63,6 +64,16 @@
     }
   ],
   "resources": [
+    {
+      "title": "Íconos de Accordion: ¿Cuáles usar?",
+      "description": "Descubre qué íconos funcionan mejor en accordions y cómo evitar errores comunes.",
+      "link": "https://smashingmagazine.com/2026/10/accordion-icons-which-work-best/",
+      "categories": [
+        "design"
+      ],
+      "date": "2026-12-07 15:37:37",
+      "source": "Smashing Magazine"
+    },
     {
       "title": "Trucos de código de Doom/Quake",
       "description": "Descubre los ingeniosos hacks que hicieron veloces a los clásicos Doom y Quake.",
