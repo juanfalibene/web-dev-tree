@@ -3,8 +3,8 @@
     "title": "Web Dev Tree",
     "description": "Curated web development & UX/UI resources",
     "exported_at": "2026-12-07",
-    "total": 76,
-    "last_updated": "2026-12-07"
+    "total": 77,
+    "last_updated": "2026-12-14"
   },
   "categories": [
     {
@@ -64,6 +64,16 @@
     }
   ],
   "resources": [
+    {
+      "title": "Agentes de IA expertos en UI",
+      "description": "Enseña a agentes de IA a validar interfaces visuales fácilmente.",
+      "link": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/",
+      "categories": [
+        "ai"
+      ],
+      "date": "2026-12-14 21:05:25",
+      "source": "Codrops"
+    },
     {
       "title": "Íconos de Accordion: ¿Cuáles usar?",
       "description": "Descubre qué íconos funcionan mejor en accordions y cómo evitar errores comunes.",

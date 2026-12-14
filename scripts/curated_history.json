@@ -168,5 +168,15 @@
     "link": "https://smashingmagazine.com/2026/10/accordion-icons-which-work-best/",
     "category": "design",
     "category_id": 10
+  },
+  {
+    "date": "2026-12-14T21:05:25.103204+00:00",
+    "week": 51,
+    "source": "Codrops",
+    "title": "Agentes de IA expertos en UI",
+    "content_text": "Enseña a agentes de IA a validar interfaces visuales fácilmente.",
+    "link": "https://tympanus.net/codrops/2026/12/14/agents-ui-experts-chromatic/",
+    "category": "ai",
+    "category_id": 14
   }
 ]
