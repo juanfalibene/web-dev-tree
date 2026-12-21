@@ -3,8 +3,8 @@
     "title": "Web Dev Tree",
     "description": "Curated web development & UX/UI resources",
     "exported_at": "2026-12-07",
-    "total": 77,
-    "last_updated": "2026-12-14"
+    "total": 78,
+    "last_updated": "2026-12-21"
   },
   "categories": [
     {
@@ -64,6 +64,16 @@
     }
   ],
   "resources": [
+    {
+      "title": "IA para mejorar tu SEO",
+      "description": "Chatea con tus datos de SEO para entenderlos mejor y optimizar.",
+      "link": "https://www.producthunt.com/products/screpy",
+      "categories": [
+        "ai"
+      ],
+      "date": "2026-12-21 11:57:30",
+      "source": "Product Hunt"
+    },
     {
       "title": "Agentes de IA expertos en UI",
       "description": "Enseña a agentes de IA a validar interfaces visuales fácilmente.",
