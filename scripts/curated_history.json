@@ -188,5 +188,15 @@
     "link": "https://www.producthunt.com/products/screpy",
     "category": "ai",
     "category_id": 14
+  },
+  {
+    "date": "2026-12-28T13:19:33.570805+00:00",
+    "week": 53,
+    "source": "A List Apart",
+    "title": "IA para la Accesibilidad",
+    "content_text": "Explora cómo la IA puede potenciar la accesibilidad web. ¡Un tema clave!",
+    "link": "https://alistapart.com/article/opportunities-for-ai-in-accessibility/",
+    "category": "ai",
+    "category_id": 14
   }
 ]
