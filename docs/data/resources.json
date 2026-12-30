@@ -3,8 +3,8 @@
     "title": "Web Dev Tree",
     "description": "Curated web development & UX/UI resources",
     "exported_at": "2026-12-07",
-    "total": 78,
-    "last_updated": "2026-12-21"
+    "total": 79,
+    "last_updated": "2026-12-30"
   },
   "categories": [
     {
@@ -64,6 +64,16 @@
     }
   ],
   "resources": [
+    {
+      "title": "Prism",
+      "description": "Compara traducciones, anchos y tamaños de texto antes del handoff UI.",
+      "link": "https://thamaraiselvans2005.github.io/prism/",
+      "categories": [
+        "tools"
+      ],
+      "date": "2026-12-30 10:37:00",
+      "source": "github-issue-1"
+    },
     {
       "title": "IA para mejorar tu SEO",
       "description": "Chatea con tus datos de SEO para entenderlos mejor y optimizar.",
