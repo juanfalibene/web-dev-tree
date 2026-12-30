@@ -191,6 +191,28 @@ def main():
     if not entries:
         print(f"Error: no se pudieron obtener entradas del feed de {target_feed['name']}. Abortando para evitar contenido inventado.")
         sys.exit(1)
+
+    # Filtrar enlaces ya publicados en docs/data/resources.json o scripts/curated_history.json
+    base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    resources_path = os.path.join(base_dir, "docs", "data", "resources.json")
+    _, static_links = load_static_resources(resources_path)
+    known_links = {u.strip().rstrip("/") for u in static_links if u}
+
+    history_path = os.path.join(os.path.dirname(__file__), "curated_history.json")
+    if os.path.exists(history_path):
+        try:
+            with open(history_path, "r", encoding="utf-8") as f:
+                for item in json.load(f):
+                    if item.get("link"):
+                        known_links.add(item["link"].strip().rstrip("/"))
+        except Exception:
+            pass
+
+    entries = [e for e in entries if e.link.strip().rstrip("/") not in known_links]
+    if not entries:
+        print(f"Todos los ítems recientes de {target_feed['name']} ya fueron publicados anteriormente. Saltando esta semana.")
+        sys.exit(0)
+
     valid_links = {entry.link for entry in entries}
 
     links_payload = ""
